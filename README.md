@@ -7,8 +7,6 @@
 
 🔎 Member of Physical Computing Lab at UFC
 
-✒️ Design enthusiast
-
 _____
 
 ## Tech Stack: 
