@@ -30,7 +30,7 @@ IT Intern
    align="left"
   alt = "C++"
   title = "C++"
-  width = "90px"
+  width = "60px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
 
