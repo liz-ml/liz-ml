@@ -14,7 +14,7 @@ IT Intern
   align="left"
   alt = "PYTHON"
   title = "PYTHON"
-  width = "90px"
+  width = "60px"
   style = "padding-right: 10px;"
    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
 
@@ -22,7 +22,7 @@ IT Intern
   align="left"
   alt = "GOLANG"
   title = "GOLANG"
-  width = "90px"
+  width = "60px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" />
                               
@@ -39,7 +39,7 @@ IT Intern
   align="left"
   alt = "POSTGRESQL"
   title = "POSTGRESQL"
-  width = "90px"
+  width = "60px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
 
@@ -47,7 +47,7 @@ IT Intern
   align="left"
   alt = "SQL"
   title = "SQL"
-  width = "90px"
+  width = "60px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
           
@@ -56,7 +56,7 @@ IT Intern
   align="left"
   alt = "DOCKER"
   title = "DOCKER"
-  width = "90px"
+  width = "60px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
 
@@ -64,7 +64,7 @@ IT Intern
   align="left"
   alt = "AWS"
   title = "AWS"
-  width = "90px"
+  width = "60px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" />
 
@@ -72,7 +72,7 @@ IT Intern
   align="left"
   alt = "AZURE"
   title = "AZURE"
-  width = "90px"
+  width = "60px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />
 
@@ -80,7 +80,7 @@ IT Intern
   align="left"
   alt = "AZURE"
   title = "AZURE"
-  width = "90px"
+  width = "60"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
 
