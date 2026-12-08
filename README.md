@@ -3,23 +3,22 @@
 
 Systems and Digital Media student at UFC - Brasil, Ceara
 
+Backend Devoleper and Data Engineer
+
 IT Intern
 
-Member of Physical Computing Lab at UFC
-
-_____
 
 ## Tech Stack: 
 
  <img 
-   align="left"
+  align="left"
   alt = "PYTHON"
   title = "PYTHON"
   width = "90px"
   style = "padding-right: 10px;"
    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
 
-   <img 
+  <img 
   align="left"
   alt = "GOLANG"
   title = "GOLANG"
