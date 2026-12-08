@@ -1,11 +1,11 @@
 ### Liz Maciel Lopes
 
 
-🎓 Systems and Digital Media student at UFC - Brasil, Ceara
+Systems and Digital Media student at UFC - Brasil, Ceara
 
-💻 IT Intern
+IT Intern
 
-🔎 Member of Physical Computing Lab at UFC
+Member of Physical Computing Lab at UFC
 
 _____
 
@@ -15,7 +15,7 @@ _____
    align="left"
   alt = "PYTHON"
   title = "PYTHON"
-  width = "30px"
+  width = "90px"
   style = "padding-right: 10px;"
    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
 
@@ -23,7 +23,7 @@ _____
   align="left"
   alt = "GOLANG"
   title = "GOLANG"
-  width = "30px"
+  width = "90px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" />
                               
@@ -31,24 +31,33 @@ _____
    align="left"
   alt = "C++"
   title = "C++"
-  width = "30px"
+  width = "90px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
 
   
- <img 
+  <img 
   align="left"
   alt = "POSTGRESQL"
   title = "POSTGRESQL"
-  width = "30px"
+  width = "90px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
 
    <img 
   align="left"
+  alt = "SQL"
+  title = "SQL"
+  width = "90px"
+  style = "padding-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
+          
+
+   <img 
+  align="left"
   alt = "DOCKER"
   title = "DOCKER"
-  width = "30px"
+  width = "90px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
 
@@ -56,15 +65,15 @@ _____
   align="left"
   alt = "AWS"
   title = "AWS"
-  width = "30px"
+  width = "90px"
   style = "padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" />
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" />
 
    <img 
   align="left"
   alt = "AZURE"
   title = "AZURE"
-  width = "30px"
+  width = "90px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />
 
@@ -72,7 +81,7 @@ _____
   align="left"
   alt = "AZURE"
   title = "AZURE"
-  width = "30px"
+  width = "90px"
   style = "padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
 
